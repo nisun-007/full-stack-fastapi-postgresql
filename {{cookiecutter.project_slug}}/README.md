@@ -485,7 +485,7 @@ version: '3'
 services:
   db:
     volumes:
-      - 'app-db-data:/var/lib/postgresql/data/pgdata'
+      - 'app-db-data:/var/lib/postgresql'
     deploy:
       placement:
         constraints:
@@ -499,7 +499,7 @@ version: '3'
 services:
   db:
     volumes:
-      - 'app-db-data:/var/lib/postgresql/data/pgdata'
+      - 'app-db-data:/var/lib/postgresql'
     deploy:
       placement:
         constraints:
